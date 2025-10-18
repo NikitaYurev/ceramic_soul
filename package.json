@@ -1,0 +1,31 @@
+{
+  "name": "project",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "ceramic",
+    "corporate",
+    "multipaged",
+    "website"
+  ],
+  "homepage": "https://github.com/NikitaYurev/ceramic_soul#readme",
+  "bugs": {
+    "url": "https://github.com/NikitaYurev/ceramic_soul/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/NikitaYurev/ceramic_soul.git"
+  },
+  "license": "ISC",
+  "author": "Nikita Yuriev",
+  "type": "commonjs",
+  "main": "vite.config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "postcss-pxtorem": "^6.1.0",
+    "sass": "^1.93.2",
+    "vite": "^7.1.9"
+  }
+}
