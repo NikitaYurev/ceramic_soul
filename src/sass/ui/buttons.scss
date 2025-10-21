@@ -8,6 +8,21 @@
   font-size: 20px;
 }
 
+.btn-send {
+  @include button;
+  width: 220px;
+  height: 40px;
+  font-size: 16px;
+  &:focus {
+    outline: 1px solid v.$ceramic;
+    border: 1px solid v.$ceramic;
+  }
+  &:disabled {
+    color: v.$ui-disabled;
+    border: 1px solid v.$ui-disabled;
+  }
+}
+
 @media screen and (min-width: 1200px) {
   .btn-default {
     &:hover {
@@ -19,6 +34,16 @@
       background: rgba(217, 217, 217, 0.1);
       color: v.$dark;
       border: none;
+    }
+  }
+  .btn-send {
+    &:active {
+      outline: 1px solid v.$ceramic;
+      border: 1px solid v.$ceramic;
+    }
+    &:hover {
+      color: v.$ceramic;
+      border: 1px solid v.$ceramic;
     }
   }
 }
