@@ -1,0 +1,41 @@
+@use "/src/sass/base/variables.scss" as v;
+
+.about {
+  padding-top: 50px;
+  &__title {
+    margin-top: 60px;
+  }
+  &__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 35px;
+  }
+  &__img {
+    padding-top: 60px;
+    width: 100%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .about {
+    &__img {
+      padding: 60px 74px 0 74px;
+    }
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .about {
+    &__wrapper {
+      column-gap: 20px;
+    }
+    &__img {
+      width: 100%;
+      flex-direction: row;
+      padding: 60px 0 0 0;
+    }
+    &__main-text {
+      
+    }
+  }
+}

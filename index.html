@@ -19,6 +19,19 @@
       <img src="/src/img/promo/potter.jpg" alt="potter" class="promo__potter" />
       <div class="container">
         <div class="header">
+          <div class="header__menu">
+            <div class="header__menu-close">
+              <span></span>
+              <span></span>
+            </div>
+            <nav class="header__menu-nav">
+              <ul>
+                <li><a href="#" class="header__menu-link">catalog</a></li>
+                <li><a href="#" class="header__menu-link">blog</a></li>
+                <li><a href="#" class="header__menu-link">about</a></li>
+              </ul>
+            </nav>
+          </div>
           <div class="header__top">
             <div class="burger">
               <span></span>
@@ -165,32 +178,106 @@
       <div class="container">
         <h2 class="title-h2">check out our works</h2>
 
-        <!-- Slider main container -->
-        <div class="swiper works__slider">
-          <!-- Additional required wrapper -->
-          <div class="swiper-wrapper">
-            <!-- Slides -->
-            <div class="swiper-slide">
-              <img src="src/img/works/tea-1.jpg" alt="tea-1" />
-            </div>
-            <div class="swiper-slide">
-              <img src="src/img/works/tea-2.jpg" alt="tea-2" />
-            </div>
-            <div class="swiper-slide">
-              <img src="src/img/works/tea-3.jpg" alt="tea-3" />
-            </div>
-            <div class="swiper-slide">
-              <img src="src/img/works/tea-2.jpg" alt="tea-2" />
+        <div class="works__wrapper">
+          <!-- Slider main container -->
+          <div class="swiper works__slider">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+              <!-- Slides -->
+              <div class="swiper-slide">
+                <img src="src/img/works/tea-1.jpg" alt="tea-1" />
+              </div>
+              <div class="swiper-slide">
+                <img src="src/img/works/tea-2.jpg" alt="tea-2" />
+              </div>
+              <div class="swiper-slide">
+                <img src="src/img/works/tea-3.jpg" alt="tea-3" />
+              </div>
+              <div class="swiper-slide">
+                <img src="src/img/works/tea-2.jpg" alt="tea-2" />
+              </div>
             </div>
           </div>
           <!-- If we need pagination -->
           <div class="swiper-pagination"></div>
+          <button class="icon-left-open works__slider-nav"></button>
+          <button class="icon-right-open works__slider-nav"></button>
         </div>
-        <!-- If we need navigation buttons -->
-        <div class="swiper-button-prev"></div>
-        <div class="swiper-button-next"></div>
       </div>
     </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="pure-g footer__wrapper">
+          <div class="pure-u-1 pure-u-md-1 pure-u-xl-1-3 footer__col">
+            <h4 class="footer__title-h4">newsletter</h4>
+            <p class="footer__text">Keep up to date with news and promotions</p>
+            <form class="footer__form" action="#">
+              <fieldset class="footer__fieldset">
+                <div class="footer__input-block">
+                  <input
+                    class="footer__input"
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your e-mail"
+                    required
+                  />
+                </div>
+              </fieldset>
+              <label class="footer__label footer__check-block" for="checkbox">
+                <input
+                  required
+                  class="footer__checkbox"
+                  type="checkbox"
+                  id="checkbox"
+                />
+                I agree with the <a href="#">terms</a></label
+              >
+              <button class="btn-submit footer__btn">submit</button>
+            </form>
+          </div>
+          <div class="pure-u-1 pure-u-md-3-5 pure-u-xl-1-3 footer__col">
+            <div class="footer__links-wrapper">
+              <div class="footer__links-group">
+                <h4 class="footer__title-h4">discover</h4>
+                <div class="footer__links-list">
+                  <a class="footer__link">About Us</a>
+                  <a class="footer__link">Blog</a>
+                </div>
+              </div>
+              <div class="footer__links-group">
+                <h4 class="footer__title-h4">shopping</h4>
+                <div class="footer__links-list">
+                  <a class="footer__link">Catalog</a>
+                </div>
+              </div>
+              <div class="footer__links-group">
+                <h4 class="footer__title-h4">information</h4>
+                <div class="footer__links-list">
+                  <a class="footer__link">Terms and Conditions</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="pure-u-1 pure-u-md-2-5 pure-u-xl-1-3 footer__col">
+            <div class="footer__social-group">
+              <h4 class="footer__title-h4">follow us</h4>
+              <div class="footer__social-links">
+                <span class="icon-facebook"></span>
+                <span class="icon-instagram"></span>
+                <span class="icon-pinterest-circled"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer__by">
+          <div class="footer__text authority">
+            © Copyright 2025, Ceramic soul
+          </div>
+        </div>
+      </div>
+    </footer>
 
     <script type="module" src="/src/js/script.js"></script>
   </body>

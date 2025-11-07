@@ -1,0 +1,6 @@
+@use "/src/sass/base/mixins.scss" as *;
+
+.footer__text {
+  @include footer-text;
+  font-size: 16px;
+}

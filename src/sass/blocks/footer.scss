@@ -1,0 +1,127 @@
+@use "/src/sass/base/variables.scss" as v;
+
+.footer {
+  margin-top: 95px;
+  background-color: v.$dark;
+  &__col {
+    padding-top: 60px;
+  }
+  &__fieldset {
+    border: none;
+    margin: 0;
+    padding: 0;
+  }
+  &__label {
+    color: v.$light;
+  }
+  &__text {
+    padding-top: 40px;
+  }
+  &__input {
+    width: 293px;
+    height: 32px;
+    margin-top: 40px;
+    padding: 0 20px 14.5px 0;
+    border: none;
+    border-bottom: 1px solid v.$light;
+    background-color: v.$dark;
+    color: v.$light;
+    &:active {
+      border-bottom: 1px solid v.$ui-active;
+      color: v.$ui-active;
+    }
+    &:focus {
+      outline: none;
+    }
+  }
+  &__check-block {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    a {
+      color: rgb(162, 45, 198);
+      text-decoration: none;
+      margin-left: 2px;
+    }
+  }
+  &__checkbox {
+    margin-right: 15px;
+    width: 15px;
+    height: 15px;
+    border: 1px solid v.$light;
+    background-color: v.$dark;
+  }
+  &__btn {
+    margin-top: 20px;
+  }
+  &__links-wrapper {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  &__links-group {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+  &__links-list {
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+    row-gap: 20px;
+  }
+  &__link {
+    color: v.$light;
+    text-decoration: none;
+  }
+  &__social-group {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+  &__social-links {
+    padding-top: 40px;
+    color: v.$light;
+    font-size: 20px;
+  }
+  .authority {
+    padding: 50px 0;
+    text-align: center;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .footer {
+    &__social-group {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: flex-end;
+    }
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .footer {
+    margin-top: 90px;
+
+    &__col:nth-child(3) {
+      justify-items: center;
+    }
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .footer {
+    margin-top: 130px;
+
+    &__col:nth-child(3) {
+      justify-items: center;
+    }
+    &__by > &__text {
+      padding-top: 15px;
+    }
+  }
+}

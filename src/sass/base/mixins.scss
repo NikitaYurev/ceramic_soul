@@ -23,3 +23,51 @@
   text-transform: uppercase;
   cursor: pointer;
 }
+
+@mixin button-footer {
+  display: block;
+  padding: 0 10px;
+  background-color: transparent;
+  border: 1px solid v.$light;
+  border-radius: 2px;
+  text-align: center;
+  color: v.$light;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+@mixin footer-title {
+  color: v.$light;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+@mixin footer-text {
+  color: v.$light;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@mixin angle-decoration {
+  &::after,
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: v.$dark;
+  }
+  &::after {
+    width: 200px;
+    height: 1px;
+  }
+  &::before {
+    width: 1px;
+    height: 200px;
+  }
+}
